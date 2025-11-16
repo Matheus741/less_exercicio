@@ -1,0 +1,20 @@
+{
+  "name": "exercicioless",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build-css": "lessc src/styles/main.less build/styles/main.css",
+    "watch-css":"less-watch-compiler source/styles build/styles main.less"
+    
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "less": "^4.4.2"
+  }
+}
